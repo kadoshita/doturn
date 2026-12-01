@@ -17,7 +17,7 @@ jobs:
     - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       timeout-minutes: 5
     - name: Setup .NET
-      uses: actions/setup-dotnet@a98b56852c35b8e3190ac28c8c2271da59106c68 # v6.0.0
+      uses: actions/setup-dotnet@0f4a354dd5547a28c70b7853dbd95d5b67886e73 # v6.1.0
       timeout-minutes: 5
       with:
         global-json-file: global.json
@@ -42,7 +42,7 @@ jobs:
       working-directory: test/Doturn.Test/
       timeout-minutes: 5
     - name: Generate coverage report
-      uses: danielpalme/ReportGenerator-GitHub-Action@861674232075b2c6bd1405a04c4bb9b150653e81 # 5.5.12
+      uses: danielpalme/ReportGenerator-GitHub-Action@70c37c4d588cff5bf9cf190830c6f01dfcfb884b # 5.6.1
       timeout-minutes: 5
       with:
         reports: test/Doturn.Test/coverage/**/coverage.cobertura.xml
