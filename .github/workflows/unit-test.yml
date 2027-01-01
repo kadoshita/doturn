@@ -42,7 +42,7 @@ jobs:
       working-directory: test/Doturn.Test/
       timeout-minutes: 5
     - name: Generate coverage report
-      uses: danielpalme/ReportGenerator-GitHub-Action@70c37c4d588cff5bf9cf190830c6f01dfcfb884b # 5.6.1
+      uses: danielpalme/ReportGenerator-GitHub-Action@88efc4cb9f41da9b7607cac7859e842453cf97ff # 5.6.5
       timeout-minutes: 5
       with:
         reports: test/Doturn.Test/coverage/**/coverage.cobertura.xml
